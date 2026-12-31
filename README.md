@@ -1,4 +1,4 @@
-# CodePilot AI 🚀
+# CodePilot AI 
 ### AI-Powered DevOps & Intelligent Code Review Platform
 
 **CodePilot AI** is an AI-powered developer platform designed to help software engineers understand codebases, identify potential bugs, detect security issues, and improve code quality.
@@ -9,7 +9,7 @@ It combines modern full-stack engineering with Large Language Models (LLMs), Ret
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Traditional code review can be time-consuming, repetitive, and difficult to scale. Developers often need to switch between multiple tools to understand unfamiliar codebases, investigate bugs, identify vulnerabilities, and review pull requests.
 
@@ -17,7 +17,7 @@ CodePilot AI aims to bring these workflows into one unified platform.
 
 Developers will be able to connect their GitHub repositories, analyze source code, receive AI-generated review suggestions, ask questions about their codebase, and monitor code quality through an interactive dashboard.
 
-### 🎯 Project Goals
+###  Project Goals
 
 - Automate repetitive code review tasks.
 - Identify potential bugs and code-quality issues.
@@ -29,7 +29,7 @@ Developers will be able to connect their GitHub repositories, analyze source cod
 
 ---
 
-## ✨ Core Features
+##  Core Features
 
 ### 1. Authentication & User Management
 - Secure user registration and login.
@@ -100,7 +100,7 @@ The assistant will use relevant repository context to generate more useful respo
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -123,7 +123,7 @@ The assistant will use relevant repository context to generate more useful respo
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```mermaid
 flowchart TD
@@ -154,7 +154,7 @@ flowchart TD
 
 ---
 
-## 📁 Planned Project Structure
+##📁 Planned Project Structure
 
 ```text
 codepilot-ai/
