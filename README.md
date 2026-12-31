@@ -154,7 +154,7 @@ flowchart TD
 
 ---
 
-##📁 Planned Project Structure
+## Planned Project Structure
 
 ```text
 codepilot-ai/
