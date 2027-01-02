@@ -7,6 +7,12 @@ export interface Repository {
   language: 'TypeScript' | 'JavaScript'
   openPulls: number
   files: number
+  description: string
+  stars: number
+  branches: number
+  updated: string
+  mine: boolean
+  favorite: boolean
   indexed: boolean
 }
 

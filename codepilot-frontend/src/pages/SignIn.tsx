@@ -13,7 +13,7 @@ function LiveReview() {
   const [run, setRun] = useState(0)
   return (
     <div>
-      <div key={run} className="relative overflow-hidden rounded-xl bg-[#1e2546] py-4 font-mono text-xs leading-7 text-white shadow-2xl sm:text-[13px]">
+      <div key={run} className="relative overflow-hidden rounded-xl bg-forest py-4 font-mono text-xs leading-7 text-white shadow-2xl sm:text-[13px]">
         <motion.div aria-hidden className="pointer-events-none absolute inset-x-0 h-14 bg-gradient-to-b from-transparent via-marker/25 to-transparent"
           initial={{ top: '-20%', opacity: 1 }} animate={{ top: '100%', opacity: 0 }} transition={{ duration: 1.6, ease: 'linear', delay: 0.3, opacity: { delay: 1.8, duration: 0.2 } }} />
         {lines.map((line, i) => (
@@ -42,7 +42,7 @@ function LiveReview() {
 export default function SignIn() {
   const navigate = useNavigate()
   return (
-    <div className="on-ink min-h-screen bg-ink text-white">
+    <div className="on-ink min-h-screen bg-[#152619] text-white">
       <div className="mx-auto flex min-h-screen max-w-7xl flex-col px-6 py-6">
         <Logo />
         <div className="grid flex-1 items-center gap-12 py-10 lg:grid-cols-[5fr_6fr]">
@@ -50,7 +50,7 @@ export default function SignIn() {
             <h1 className="text-5xl font-bold leading-[1.02] sm:text-6xl">A second pair of eyes on every pull request</h1>
             <p className="mt-6 max-w-md text-lg text-white/70">CodePilot scans your changes, explains what could go wrong and shows you how to fix it.</p>
             <motion.button whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }} onClick={() => navigate('/')}
-              className="mt-8 flex items-center gap-2 rounded-lg bg-marker px-6 py-3 font-semibold text-ink">
+              className="mt-8 flex items-center gap-2 rounded-lg bg-leaf px-6 py-3 font-semibold text-forest">
               Open the demo <ArrowRight size={18} />
             </motion.button>
             <p className="mt-3 text-sm text-white/50">Sample data. No account needed.</p>

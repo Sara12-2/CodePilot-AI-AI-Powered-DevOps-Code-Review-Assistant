@@ -4,16 +4,18 @@
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
   --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --color-ink: #151b36;
-  --color-muted: #596079;
-  --color-line: #d8dbe8;
-  --color-canvas: #eef0f6;
-  --color-cobalt: #3346d3;
-  --color-cobalt-soft: #e4e7fc;
+  --color-ink: #14213d;
+  --color-muted: #5d6b63;
+  --color-line: #e2e8e2;
+  --color-canvas: #f8faf7;
+  --color-brand: #3f6b2f;
+  --color-brand-soft: #e6f0e0;
   --color-marker: #ffc53d;
   --color-marker-soft: #fff1c7;
   --color-critical: #c4213a;
   --color-warning: #8f5a00;
+  --color-forest: #1f3526;
+  --color-leaf: #cfe3c3;
   --color-ok: #12715b;
 }
 
@@ -22,9 +24,9 @@
   h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.015em; }
   button { cursor: pointer; }
   button:disabled { cursor: default; }
-  :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 2px; }
-  .on-ink :focus-visible { outline-color: var(--color-marker); }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  .on-ink :focus-visible { outline-color: var(--color-leaf); }
 }
-.tok-k { color: #8fa2ff; }
+.tok-k { color: #a9d18e; }
 .tok-s { color: #ffd479; }
-.tok-c { color: #8c93b3; }
+.tok-c { color: #8ca394; }

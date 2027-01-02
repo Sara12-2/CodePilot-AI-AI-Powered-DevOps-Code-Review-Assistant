@@ -1,10 +1,13 @@
 // Sample data for the demo. Replace these exports with API calls when the backend is ready.
 import type { Repository, Review } from './types'
 
+export const user = { name: 'Sara Manzoor', initials: 'SM' }
+
 export const repositories: Repository[] = [
-  { id: '1', name: 'shop-api', language: 'TypeScript', openPulls: 3, files: 84, indexed: true },
-  { id: '2', name: 'shop-web', language: 'TypeScript', openPulls: 1, files: 126, indexed: true },
-  { id: '3', name: 'notes-app', language: 'JavaScript', openPulls: 0, files: 37, indexed: false },
+  { id: '1', name: 'CodePilot AI', description: 'AI-Powered DevOps and Code Review Assistant', language: 'TypeScript', stars: 12, branches: 3, updated: '2 days ago', files: 84, openPulls: 2, indexed: true, mine: true, favorite: true },
+  { id: '2', name: 'CampusConnect', description: 'Smart University Management Platform', language: 'TypeScript', stars: 28, branches: 7, updated: '1 week ago', files: 126, openPulls: 1, indexed: true, mine: true, favorite: false },
+  { id: '3', name: 'PaperMind-AI', description: 'AI PDF Assistant with Citations', language: 'TypeScript', stars: 15, branches: 5, updated: '2 weeks ago', files: 58, openPulls: 1, indexed: true, mine: true, favorite: false },
+  { id: '4', name: 'StudySmart AI', description: 'Smart Study Companion', language: 'TypeScript', stars: 10, branches: 2, updated: '3 weeks ago', files: 37, openPulls: 0, indexed: false, mine: true, favorite: false },
 ]
 
 export const loginCode = `import { Router } from 'express'
@@ -40,7 +43,7 @@ export default function Orders() {
 
 export const reviews: Review[] = [
   {
-    id: 'r1', repo: 'shop-api', number: 42, title: 'Add user login endpoint', author: 'ali-dev',
+    id: 'r1', repo: 'CodePilot AI', number: 42, title: 'Add user login endpoint', author: 'ali-dev',
     status: 'completed', updated: '10 minutes ago', file: 'src/routes/login.ts', code: loginCode,
     findings: [
       {
@@ -64,7 +67,7 @@ export const reviews: Review[] = [
     ],
   },
   {
-    id: 'r2', repo: 'shop-web', number: 17, title: 'Show order history page', author: 'sara-codes',
+    id: 'r2', repo: 'CampusConnect', number: 17, title: 'Show order history page', author: 'sara-codes',
     status: 'completed', updated: '2 hours ago', file: 'src/pages/Orders.tsx', code: ordersCode,
     findings: [
       {
@@ -75,6 +78,6 @@ export const reviews: Review[] = [
       },
     ],
   },
-  { id: 'r3', repo: 'shop-api', number: 43, title: 'Rate limit the checkout route', author: 'ali-dev', status: 'running', updated: 'just now', file: '', code: '', findings: [] },
-  { id: 'r4', repo: 'shop-api', number: 40, title: 'Upgrade payment client', author: 'sara-codes', status: 'failed', updated: 'yesterday', file: '', code: '', findings: [] },
+  { id: 'r3', repo: 'CodePilot AI', number: 43, title: 'Rate limit the checkout route', author: 'ali-dev', status: 'running', updated: 'just now', file: '', code: '', findings: [] },
+  { id: 'r4', repo: 'PaperMind-AI', number: 40, title: 'Upgrade payment client', author: 'sara-codes', status: 'failed', updated: 'yesterday', file: '', code: '', findings: [] },
 ]

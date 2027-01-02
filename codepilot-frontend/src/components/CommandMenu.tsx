@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'motion/react'
-import { FolderGit2, GitPullRequest, MessagesSquare, Search, Settings } from 'lucide-react'
+import { FolderGit2, GitPullRequest, LayoutGrid, MessagesSquare, Search, Settings } from 'lucide-react'
 import { reviews } from '../data/demo'
 
 const commands = [
+  { label: 'Dashboard', hint: 'Page', to: '/', icon: LayoutGrid },
   ...reviews.map((r) => ({ label: r.title, hint: `${r.repo} #${r.number}`, to: `/reviews/${r.id}`, icon: GitPullRequest })),
   { label: 'Repositories', hint: 'Page', to: '/repositories', icon: FolderGit2 },
   { label: 'Ask the code', hint: 'Page', to: '/ask', icon: MessagesSquare },
@@ -46,7 +47,7 @@ export default function CommandMenu({ open, onClose }: { open: boolean; onClose:
               {results.map(({ label, hint, to, icon: Icon }, i) => (
                 <li key={to}>
                   <button onClick={() => go(to)} onMouseEnter={() => setActive(i)}
-                    className={`flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left ${i === active ? 'bg-cobalt text-white' : ''}`}>
+                    className={`flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left ${i === active ? 'bg-brand text-white' : ''}`}>
                     <Icon size={17} />
                     <span className="flex-1 truncate">{label}</span>
                     <span className="text-sm opacity-70">{hint}</span>

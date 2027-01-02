@@ -10,16 +10,16 @@ import type { Review } from '../data/types'
 export default function ReviewDetail() {
   const { id } = useParams()
   const review = reviews.find((r) => r.id === id)
-  if (!review) return <p>This review does not exist. <Link to="/" className="text-cobalt underline">See all reviews</Link></p>
+  if (!review) return <p>This review does not exist. <Link to="/" className="text-brand underline">See all reviews</Link></p>
 
   return (
     <>
-      <Link to="/" className="inline-flex items-center gap-1.5 text-sm text-cobalt"><ArrowLeft size={16} /> All reviews</Link>
+      <Link to="/" className="inline-flex items-center gap-1.5 text-sm text-brand"><ArrowLeft size={16} /> All reviews</Link>
       <h1 className="mt-2 text-3xl font-bold">{review.title}</h1>
       <p className="mb-6 text-muted">{review.repo} #{review.number} by {review.author}, {review.updated}</p>
       {review.findings.length ? <Workspace key={review.id} review={review} /> : (
         <div className="flex flex-col items-center gap-3 rounded-xl bg-white p-12 text-center">
-          {review.status === 'running' && <LoaderCircle size={28} className="text-cobalt motion-safe:animate-spin" />}
+          {review.status === 'running' && <LoaderCircle size={28} className="text-brand motion-safe:animate-spin" />}
           <p className="max-w-sm">{review.status === 'running' ? 'Checking the changed files. Findings appear here when the review finishes.' : 'The review stopped before it finished. Push a new commit to run it again.'}</p>
         </div>
       )}
@@ -53,11 +53,11 @@ function Workspace({ review }: { review: Review }) {
 
   const copy = () => navigator.clipboard?.writeText(finding.fix).then(() => setCopied(finding.id), () => setCopied(''))
   const vote = (v: 'up' | 'down') =>
-    `flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm ${votes[finding.id] === v ? 'border-cobalt bg-cobalt-soft text-cobalt' : 'border-line'}`
+    `flex items-center gap-2 rounded-lg border px-3 py-1.5 text-sm ${votes[finding.id] === v ? 'border-brand bg-brand-soft text-brand' : 'border-line'}`
 
   return (
     <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-      <div className="overflow-hidden rounded-xl bg-ink text-white">
+      <div className="on-ink overflow-hidden rounded-xl bg-forest text-white">
         <p className="flex items-center gap-2 border-b border-white/10 px-4 py-3 font-mono text-sm text-white/70"><FileCode2 size={15} />{review.file}</p>
         <div ref={box} className="relative max-h-[32rem] overflow-auto py-3 font-mono text-[13px] leading-7">
           {review.code.split('\n').map((line, i) => {

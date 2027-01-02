@@ -2,7 +2,7 @@
 
 React, TypeScript, Tailwind CSS, React Router, Motion and Lucide icons.
 
-Shortcuts: Ctrl+K (Cmd+K) searches. J and K move between findings. The sign-in page is at #/signin.
+Shortcuts: Ctrl+K (Cmd+K) searches. J and K move between findings. Logout opens the sign-in page (#/signin).
 
 ## Run it
 Requires Node.js 20.19+ or 22.12+.
